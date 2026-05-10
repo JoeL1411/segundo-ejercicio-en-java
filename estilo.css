@@ -1,0 +1,64 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f1ea;
+    margin: 0;
+    padding: 30px;
+}
+
+/* TITULO */
+h1{
+    text-align: center;
+    color: #4b3832;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+/* CONTENEDOR MENU */
+.menu{
+    width: 320px;
+    margin: 0 auto;
+    display: grid;
+    gap: 12px;
+}
+
+/* BOTONES */
+.menu a{
+    background-color: #8d6e63;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    text-align: center;
+    border: 2px solid #6d4c41;
+    font-size: 17px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+/* EFECTO */
+.menu a:hover{
+    background-color: #6d4c41;
+}
+
+/* CAJAS */
+.caja{
+    width: 520px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #d7ccc8;
+}
+.volver{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #8d6e63;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #6d4c41;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.volver:hover{
+    background-color: #6d4c41;
+}
